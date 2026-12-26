@@ -1,4 +1,4 @@
-package Leetcode.BTCollectionFramework.List.BT217;
+package Leetcode.BTCollectionFramework.Set.BT217;
 
 import java.util.HashSet;
 
